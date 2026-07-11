@@ -1,0 +1,41 @@
+2026-07-10 21:54:37,973 | INFO | QA Analysis Started
+2026-07-10 21:54:38,009 | INFO | QA Analysis Completed
+2026-07-10 22:00:38,955 | INFO | Dashboard Started
+2026-07-10 22:00:38,969 | INFO | QA Analysis Started
+2026-07-10 22:00:39,002 | INFO | QA Analysis Completed
+2026-07-10 22:00:39,006 | INFO | Dashboard Analysis Completed
+2026-07-10 23:13:09,008 | INFO | Dashboard Started
+2026-07-10 23:13:09,019 | INFO | QA Analysis Started
+2026-07-10 23:13:09,044 | INFO | QA Analysis Completed
+2026-07-10 23:13:09,046 | INFO | Dashboard Analysis Completed
+2026-07-10 23:13:33,533 | INFO | Dashboard Started
+2026-07-10 23:13:33,536 | INFO | QA Analysis Started
+2026-07-10 23:13:33,557 | INFO | QA Analysis Completed
+2026-07-10 23:13:33,559 | INFO | Dashboard Analysis Completed
+2026-07-10 23:21:14,778 | INFO | Dashboard Started
+2026-07-10 23:21:14,785 | INFO | QA Analysis Started
+2026-07-10 23:21:14,803 | INFO | QA Analysis Completed
+2026-07-10 23:21:14,805 | INFO | Dashboard Analysis Completed
+2026-07-10 23:52:28,948 | INFO | QA Analysis Started
+2026-07-10 23:52:29,047 | INFO | QA Analysis Completed
+2026-07-11 10:13:58,476 | INFO | Dashboard Started
+2026-07-11 10:13:58,492 | INFO | QA Analysis Started
+2026-07-11 10:13:58,553 | INFO | QA Analysis Completed
+2026-07-11 10:13:58,558 | INFO | Dashboard Analysis Completed
+2026-07-11 10:16:49,261 | INFO | Dashboard Started
+2026-07-11 10:16:49,273 | INFO | QA Analysis Started
+2026-07-11 10:16:49,306 | INFO | QA Analysis Completed
+2026-07-11 10:16:49,309 | INFO | Dashboard Analysis Completed
+2026-07-11 11:00:49,206 | INFO | QA Analysis Started
+2026-07-11 11:00:49,905 | INFO | QA Analysis Completed
+2026-07-11 11:00:50,597 | WARNING | Failed to multipart ingest runs: langsmith.utils.LangSmithAuthError: Authentication failed for https://api.smith.langchain.com/runs/multipart. HTTPError('401 Client Error: Unauthorized for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Unauthorized"}\n')trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2e93-7fe3-824d-5df9a3ef67e7; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2e94-7782-b342-31b2dd359f3d; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2e99-7cb0-850c-19629fe1a081; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2ea0-7052-8439-ca134fe11bba; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2ea1-75d1-8088-10dfed8645d3; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2ea2-79b2-97b0-689a915fb0e1; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2ea7-7500-ad74-87d8e6e04f82; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2ea8-7203-95f2-6dbdacfd2bbe; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2ead-74a3-8ead-6d2d7d06f9c7; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2eae-73a2-8cea-6d3acd72a8b3; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2eaf-7f70-b025-b4c2c3c9194e; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2eb0-7062-96d8-c9eb278225a9; trace=019f4fa8-2bfe-78e1-be3e-fdbef64fc04f,id=019f4fa8-2eb0-7062-96d8-c9f3779c487a
+2026-07-11 11:01:30,235 | INFO | Dashboard Started
+2026-07-11 11:01:30,246 | INFO | QA Analysis Started
+2026-07-11 11:01:30,328 | INFO | QA Analysis Completed
+2026-07-11 11:01:30,334 | INFO | Dashboard Analysis Completed
+2026-07-11 11:01:31,193 | WARNING | Failed to send compressed multipart ingest: langsmith.utils.LangSmithAuthError: Authentication failed for https://api.smith.langchain.com/runs/multipart. HTTPError('401 Client Error: Unauthorized for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Unauthorized"}\n')trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc47-7a60-8ede-749f728f75fb; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc53-77c1-9ec1-e34a1541de0e; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc53-77c1-9ec1-e34a1541de0e; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc55-75d1-afd2-3bed78958121; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc55-75d1-afd2-3bed78958121; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc5f-75e2-b8f1-292fc57d39f4; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc5f-75e2-b8f1-292fc57d39f4; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc6b-7ad1-a242-5910911b8d43; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc6b-7ad1-a242-5910911b8d43; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc6c-76b2-bd97-f6da6428d797; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc6c-76b2-bd97-f6da6428d797; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc6e-7b63-b701-40ae7fba4695; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc6e-7b63-b701-40ae7fba4695; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc7a-7b93-ac58-133417e8af66; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc7a-7b93-ac58-133417e8af66; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc7c-7d42-a58d-3f93fff66796; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc7c-7d42-a58d-3f93fff66796; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc8c-76e0-ae08-c294eb4df1a3; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc8c-76e0-ae08-c294eb4df1a3; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc8e-7753-994a-b6562a2e13ea; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc8e-7753-994a-b6562a2e13ea; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc8f-79d3-a879-53fce9d57380; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc8f-79d3-a879-53fce9d57380; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc90-7e40-afab-84badef4c418; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc90-7e40-afab-84badef4c418; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc92-7ea0-8f7e-e86bcb7bcc06; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc92-7ea0-8f7e-e86bcb7bcc06; trace=019f4fa8-cc47-7a60-8ede-749f728f75fb,id=019f4fa8-cc47-7a60-8ede-749f728f75fb
+2026-07-11 12:50:07,584 | INFO | Dashboard Started
+2026-07-11 12:50:07,592 | INFO | QA Analysis Started
+2026-07-11 12:50:07,873 | INFO | QA Analysis Completed
+2026-07-11 12:50:07,876 | INFO | Dashboard Analysis Completed
+2026-07-11 12:50:12,186 | WARNING | Failed to multipart ingest runs: langsmith.utils.LangSmithAuthError: Authentication failed for https://api.smith.langchain.com/runs/multipart. HTTPError('401 Client Error: Unauthorized for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Unauthorized"}\n')trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3eb1-7583-a70f-dfb74555595f; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fac-7b82-bd74-107860d5c103; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fad-7832-bf0c-f8c2ac9749ff; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fb0-7ea3-9624-dbfa20d0d175; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fb4-7381-907f-e4c27a5fb0c2; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fb5-78a2-88d1-d382518bec7e; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fb6-7000-927d-f59708941628; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fba-7673-ad48-9adbfd23e65f; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fba-7673-ad48-9ae5b5933a75; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fbe-7a30-bc73-7da9f3da78a2; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fbf-7282-8a30-a2dcedea6d76; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fbf-7282-8a30-a2ecba9f5bca; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fc0-7840-b16c-e1d97445ade7; trace=019f500c-3eb1-7583-a70f-dfb74555595f,id=019f500c-3fc0-7840-b16c-e1e79c703ee3
